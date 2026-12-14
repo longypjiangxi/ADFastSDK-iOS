@@ -1,0 +1,56 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -module-name ADFastSDK -package-name pkg
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import AdServices
+import AdSupport
+import AppTrackingTransparency
+import Foundation
+import Network
+import Security
+import StoreKit
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers final public class ADFast : @unchecked Swift::Sendable {
+  public static let shared: ADFastSDK::ADFast
+  public static let sdkVersion: Swift::String
+  @_Concurrency::MainActor final public func start(config: ADFastSDK::ADFastConfig)
+  @_Concurrency::MainActor final public func requestTrackingAuthorization(completion: ((AppTrackingTransparency::ATTrackingManager.AppTrackingTransparency::AuthorizationStatus) -> Swift::Void)? = nil)
+  final public func setLogHandler(_ handler: ((Swift::String) -> Swift::Void)?)
+  final public var afid: Swift::String? {
+    get
+  }
+  final public var isInstallReported: Swift::Bool {
+    get
+  }
+  @_Concurrency::MainActor final public func setDataCollectionEnabled(_ enabled: Swift::Bool)
+  @objc deinit
+}
+public enum ADFastEnvironment : Swift::String, Swift::Sendable {
+  case debug
+  case production
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct ADFastConfig : Swift::Sendable {
+  public let sdkKey: Swift::String
+  public let sdkSecret: Swift::String
+  public let environment: ADFastSDK::ADFastEnvironment
+  public var baseURL: Foundation::URL
+  public var trackingBaseURL: Foundation::URL?
+  public var logEnabled: Swift::Bool
+  public var logRedactsIdentifiers: Swift::Bool
+  public var autoRequestTracking: Swift::Bool
+  public var skanEnabled: Swift::Bool
+  public var userNo: Swift::String?
+  public init(sdkKey: Swift::String, sdkSecret: Swift::String, environment: ADFastSDK::ADFastEnvironment = .production)
+}
+extension ADFastSDK::ADFastEnvironment : Swift::Equatable {}
+extension ADFastSDK::ADFastEnvironment : Swift::Hashable {}
+extension ADFastSDK::ADFastEnvironment : Swift::RawRepresentable {}

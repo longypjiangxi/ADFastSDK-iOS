@@ -1,0 +1,2114 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "ADFastSDK",
+    "printedName": "ADFastSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AppTrackingTransparency",
+        "printedName": "AppTrackingTransparency",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ADFast",
+        "printedName": "ADFast",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ADFast",
+                "printedName": "ADFastSDK.ADFast",
+                "usr": "s:9ADFastSDK0A0C"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A0C6sharedACvpZ",
+            "mangledName": "$s9ADFastSDK0A0C6sharedACvpZ",
+            "moduleName": "ADFastSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADFast",
+                    "printedName": "ADFastSDK.ADFast",
+                    "usr": "s:9ADFastSDK0A0C"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A0C6sharedACvgZ",
+                "mangledName": "$s9ADFastSDK0A0C6sharedACvgZ",
+                "moduleName": "ADFastSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdkVersion",
+            "printedName": "sdkVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A0C10sdkVersionSSvpZ",
+            "mangledName": "$s9ADFastSDK0A0C10sdkVersionSSvpZ",
+            "moduleName": "ADFastSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A0C10sdkVersionSSvgZ",
+                "mangledName": "$s9ADFastSDK0A0C10sdkVersionSSvgZ",
+                "moduleName": "ADFastSDK",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ADFastConfig",
+                "printedName": "ADFastSDK.ADFastConfig",
+                "usr": "s:9ADFastSDK0A6ConfigV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9ADFastSDK0A0C5start6configyAA0A6ConfigV_tF",
+            "mangledName": "$s9ADFastSDK0A0C5start6configyAA0A6ConfigV_tF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestTrackingAuthorization",
+            "printedName": "requestTrackingAuthorization(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((AppTrackingTransparency.ATTrackingManager.AuthorizationStatus) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AppTrackingTransparency.ATTrackingManager.AuthorizationStatus) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AuthorizationStatus",
+                        "printedName": "AppTrackingTransparency.ATTrackingManager.AuthorizationStatus",
+                        "usr": "c:@E@ATTrackingManagerAuthorizationStatus"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9ADFastSDK0A0C28requestTrackingAuthorization10completionyySo017ATTrackingManagerE6StatusVcSg_tF",
+            "mangledName": "$s9ADFastSDK0A0C28requestTrackingAuthorization10completionyySo017ATTrackingManagerE6StatusVcSg_tF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLogHandler",
+            "printedName": "setLogHandler(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9ADFastSDK0A0C13setLogHandleryyySScSgF",
+            "mangledName": "$s9ADFastSDK0A0C13setLogHandleryyySScSgF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "afid",
+            "printedName": "afid",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A0C4afidSSSgvp",
+            "mangledName": "$s9ADFastSDK0A0C4afidSSSgvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A0C4afidSSSgvg",
+                "mangledName": "$s9ADFastSDK0A0C4afidSSSgvg",
+                "moduleName": "ADFastSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInstallReported",
+            "printedName": "isInstallReported",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A0C17isInstallReportedSbvp",
+            "mangledName": "$s9ADFastSDK0A0C17isInstallReportedSbvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A0C17isInstallReportedSbvg",
+                "mangledName": "$s9ADFastSDK0A0C17isInstallReportedSbvg",
+                "moduleName": "ADFastSDK",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "setDataCollectionEnabled",
+            "printedName": "setDataCollectionEnabled(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:9ADFastSDK0A0C24setDataCollectionEnabledyySbF",
+            "mangledName": "$s9ADFastSDK0A0C24setDataCollectionEnabledyySbF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:9ADFastSDK0A0C",
+        "mangledName": "$s9ADFastSDK0A0C",
+        "moduleName": "ADFastSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ADFastEnvironment",
+        "printedName": "ADFastEnvironment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "debug",
+            "printedName": "debug",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ADFastSDK.ADFastEnvironment.Type) -> ADFastSDK.ADFastEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADFastEnvironment",
+                    "printedName": "ADFastSDK.ADFastEnvironment",
+                    "usr": "s:9ADFastSDK0A11EnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ADFastSDK.ADFastEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ADFastEnvironment",
+                        "printedName": "ADFastSDK.ADFastEnvironment",
+                        "usr": "s:9ADFastSDK0A11EnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9ADFastSDK0A11EnvironmentO5debugyA2CmF",
+            "mangledName": "$s9ADFastSDK0A11EnvironmentO5debugyA2CmF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "production",
+            "printedName": "production",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ADFastSDK.ADFastEnvironment.Type) -> ADFastSDK.ADFastEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADFastEnvironment",
+                    "printedName": "ADFastSDK.ADFastEnvironment",
+                    "usr": "s:9ADFastSDK0A11EnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ADFastSDK.ADFastEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ADFastEnvironment",
+                        "printedName": "ADFastSDK.ADFastEnvironment",
+                        "usr": "s:9ADFastSDK0A11EnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:9ADFastSDK0A11EnvironmentO10productionyA2CmF",
+            "mangledName": "$s9ADFastSDK0A11EnvironmentO10productionyA2CmF",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ADFastSDK.ADFastEnvironment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADFastEnvironment",
+                    "printedName": "ADFastSDK.ADFastEnvironment",
+                    "usr": "s:9ADFastSDK0A11EnvironmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9ADFastSDK0A11EnvironmentO8rawValueACSgSS_tcfc",
+            "mangledName": "$s9ADFastSDK0A11EnvironmentO8rawValueACSgSS_tcfc",
+            "moduleName": "ADFastSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A11EnvironmentO8rawValueSSvp",
+            "mangledName": "$s9ADFastSDK0A11EnvironmentO8rawValueSSvp",
+            "moduleName": "ADFastSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A11EnvironmentO8rawValueSSvg",
+                "mangledName": "$s9ADFastSDK0A11EnvironmentO8rawValueSSvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:9ADFastSDK0A11EnvironmentO",
+        "mangledName": "$s9ADFastSDK0A11EnvironmentO",
+        "moduleName": "ADFastSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ADFastConfig",
+        "printedName": "ADFastConfig",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sdkKey",
+            "printedName": "sdkKey",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV6sdkKeySSvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV6sdkKeySSvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV6sdkKeySSvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV6sdkKeySSvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdkSecret",
+            "printedName": "sdkSecret",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV9sdkSecretSSvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV9sdkSecretSSvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV9sdkSecretSSvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV9sdkSecretSSvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "environment",
+            "printedName": "environment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ADFastEnvironment",
+                "printedName": "ADFastSDK.ADFastEnvironment",
+                "usr": "s:9ADFastSDK0A11EnvironmentO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV11environmentAA0A11EnvironmentOvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV11environmentAA0A11EnvironmentOvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ADFastEnvironment",
+                    "printedName": "ADFastSDK.ADFastEnvironment",
+                    "usr": "s:9ADFastSDK0A11EnvironmentO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV11environmentAA0A11EnvironmentOvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV11environmentAA0A11EnvironmentOvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "baseURL",
+            "printedName": "baseURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV7baseURL10Foundation0E0Vvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV7baseURL10Foundation0E0VvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV7baseURL10Foundation0E0VvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "trackingBaseURL",
+            "printedName": "trackingBaseURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV15trackingBaseURL10Foundation0F0VSgvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logEnabled",
+            "printedName": "logEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV10logEnabledSbvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV10logEnabledSbvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV10logEnabledSbvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV10logEnabledSbvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV10logEnabledSbvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV10logEnabledSbvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV10logEnabledSbvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV10logEnabledSbvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logRedactsIdentifiers",
+            "printedName": "logRedactsIdentifiers",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV21logRedactsIdentifiersSbvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "autoRequestTracking",
+            "printedName": "autoRequestTracking",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV19autoRequestTrackingSbvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV19autoRequestTrackingSbvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV19autoRequestTrackingSbvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV19autoRequestTrackingSbvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV19autoRequestTrackingSbvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV19autoRequestTrackingSbvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV19autoRequestTrackingSbvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV19autoRequestTrackingSbvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "skanEnabled",
+            "printedName": "skanEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV11skanEnabledSbvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV11skanEnabledSbvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV11skanEnabledSbvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV11skanEnabledSbvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV11skanEnabledSbvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV11skanEnabledSbvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV11skanEnabledSbvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV11skanEnabledSbvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "userNo",
+            "printedName": "userNo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:9ADFastSDK0A6ConfigV6userNoSSSgvp",
+            "mangledName": "$s9ADFastSDK0A6ConfigV6userNoSSSgvp",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV6userNoSSSgvg",
+                "mangledName": "$s9ADFastSDK0A6ConfigV6userNoSSSgvg",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV6userNoSSSgvs",
+                "mangledName": "$s9ADFastSDK0A6ConfigV6userNoSSSgvs",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9ADFastSDK0A6ConfigV6userNoSSSgvM",
+                "mangledName": "$s9ADFastSDK0A6ConfigV6userNoSSSgvM",
+                "moduleName": "ADFastSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(sdkKey:sdkSecret:environment:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ADFastConfig",
+                "printedName": "ADFastSDK.ADFastConfig",
+                "usr": "s:9ADFastSDK0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ADFastEnvironment",
+                "printedName": "ADFastSDK.ADFastEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:9ADFastSDK0A11EnvironmentO"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:9ADFastSDK0A6ConfigV6sdkKey0D6Secret11environmentACSS_SSAA0A11EnvironmentOtcfc",
+            "mangledName": "$s9ADFastSDK0A6ConfigV6sdkKey0D6Secret11environmentACSS_SSAA0A11EnvironmentOtcfc",
+            "moduleName": "ADFastSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:9ADFastSDK0A6ConfigV",
+        "mangledName": "$s9ADFastSDK0A6ConfigV",
+        "moduleName": "ADFastSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AppTrackingTransparency",
+        "printedName": "AppTrackingTransparency",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AppTrackingTransparency",
+        "printedName": "AppTrackingTransparency",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AppTrackingTransparency",
+        "printedName": "AppTrackingTransparency",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AdSupport",
+        "printedName": "AdSupport",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AdServices",
+        "printedName": "AdServices",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Network",
+        "printedName": "Network",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "StoreKit",
+        "printedName": "StoreKit",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "StoreKit",
+        "printedName": "StoreKit",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "ADFastSDK"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/ADFast.swift",
+      "kind": "StringLiteral",
+      "offset": 436,
+      "length": 7,
+      "value": "\"1.8.1\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/ADFastConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2262,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/ADFastConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2635,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/ADFastConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 2834,
+      "length": 23,
+      "value": "\"https:\/\/api.adfast.io\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/ADFastConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 2912,
+      "length": 25,
+      "value": "\"https:\/\/track.adfast.io\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Core.swift",
+      "kind": "BooleanLiteral",
+      "offset": 784,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Core.swift",
+      "kind": "Array",
+      "offset": 947,
+      "length": 11,
+      "value": "[6, 15, 30]"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Core.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1003,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Core.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1051,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Core.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1124,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Log.swift",
+      "kind": "BooleanLiteral",
+      "offset": 55,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Core\/Log.swift",
+      "kind": "BooleanLiteral",
+      "offset": 425,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Device\/Identity.swift",
+      "kind": "StringLiteral",
+      "offset": 1114,
+      "length": 6,
+      "value": "\"afid\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1839,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3346,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3445,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3625,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "StringLiteral",
+      "offset": 3826,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/InstallReporter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3897,
+      "length": 3,
+      "value": "128"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Install\/TrackingAuthorization.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1076,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 300,
+      "length": 22,
+      "value": "\"api\/sdk\/ios\/installs\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 460,
+      "length": 24,
+      "value": "\"api\/sdk\/ios\/skan-state\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 606,
+      "length": 25,
+      "value": "\"api\/sdk\/ios\/skan-config\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 1297,
+      "length": 7,
+      "value": "\"00000\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1739,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4810,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5543,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6537,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6560,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6998,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/APIClient.swift",
+      "kind": "Array",
+      "offset": 11572,
+      "length": 58,
+      "value": "[\"afid\", \"idfa\", \"idfv\", \"asaToken\", \"userNo\", \"deviceId\"]"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Network\/NetworkWatcher.swift",
+      "kind": "StringLiteral",
+      "offset": 407,
+      "length": 24,
+      "value": "\"com.adfast.sdk.network\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANConfigLoader.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1656,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "BooleanLiteral",
+      "offset": 859,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "Array",
+      "offset": 2921,
+      "length": 25,
+      "value": "[\"low\", \"medium\", \"high\"]"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4771,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4867,
+      "length": 2,
+      "value": "35"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4872,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4877,
+      "length": 4,
+      "value": "3600"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5035,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5258,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5364,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "StringLiteral",
+      "offset": 9986,
+      "length": 6,
+      "value": "\"high\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/SKAN\/SKANStateSync.swift",
+      "kind": "StringLiteral",
+      "offset": 10030,
+      "length": 8,
+      "value": "\"medium\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 338,
+      "length": 6,
+      "value": "\"afid\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 423,
+      "length": 17,
+      "value": "\"first_open_time\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 564,
+      "length": 14,
+      "value": "\"is_reinstall\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 659,
+      "length": 18,
+      "value": "\"install_reported\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 752,
+      "length": 15,
+      "value": "\"idfa_reported\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 853,
+      "length": 14,
+      "value": "\"asa_reported\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 992,
+      "length": 25,
+      "value": "\"asa_supplement_attempts\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1052,
+      "length": 21,
+      "value": "\"collection_disabled\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1104,
+      "length": 17,
+      "value": "\"skan_registered\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1270,
+      "length": 21,
+      "value": "\"skan_remote_enabled\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1420,
+      "length": 20,
+      "value": "\"skan_state_version\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1591,
+      "length": 17,
+      "value": "\"skan_start_time\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/Defaults.swift",
+      "kind": "StringLiteral",
+      "offset": 1682,
+      "length": 16,
+      "value": "\"com.adfast.sdk\""
+    },
+    {
+      "filePath": "\/private\/var\/folders\/c5\/09wfdmjs3r9f86wqb1csb7gw0000gn\/T\/tmp.HSdCXp4mRh\/pkg\/Sources\/ADFastSDK\/Storage\/KeychainStore.swift",
+      "kind": "StringLiteral",
+      "offset": 544,
+      "length": 16,
+      "value": "\"com.adfast.sdk\""
+    }
+  ]
+}
